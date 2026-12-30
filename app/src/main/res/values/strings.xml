@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Free Fire AI Sim</string>
+    <string name="header_title">FREE FIRE AUTONOMOUS AI</string>
+    <string name="header_subtitle">بيئة محاكاة باتل رويال مستقلة • وضع الاختبار المصرح به</string>
+    <string name="start_ai">START AI</string>
+    <string name="stop_ai">STOP AI</string>
+    <string name="tab_arena">الميدان</string>
+    <string name="tab_performance">الأداء</string>
+    <string name="tab_logs">السجل</string>
+    <string name="status_ready">متوقف — جاهز للتشغيل</string>
+    <string name="status_running">نشط — تحكم ذاتي كامل</string>
+    <string name="isolated_badge">SANDBOX معزول</string>
+</resources>

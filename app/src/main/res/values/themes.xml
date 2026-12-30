@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CyberpunkAI" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/cp_bg</item>
+        <item name="android:colorBackground">@color/cp_bg</item>
+        <item name="android:statusBarColor">@color/cp_bg</item>
+        <item name="android:navigationBarColor">@color/cp_bg_alt</item>
+        <item name="android:textColorPrimary">@color/cp_text_primary</item>
+        <item name="android:textColorSecondary">@color/cp_text_secondary</item>
+    </style>
+</resources>

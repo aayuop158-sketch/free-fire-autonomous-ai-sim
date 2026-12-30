@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cp_bg">#060A13</color>
+    <color name="cp_bg_alt">#0A101E</color>
+    <color name="cp_surface">#0F182B</color>
+    <color name="cp_surface_elevated">#15213A</color>
+    <color name="cp_border">#1E3354</color>
+    <color name="cp_border_cyan">#5500F0FF</color>
+
+    <color name="cp_cyan">#00F0FF</color>
+    <color name="cp_cyan_dim">#0D4E59</color>
+    <color name="cp_magenta">#FF2A85</color>
+    <color name="cp_magenta_dim">#52122F</color>
+    <color name="cp_amber">#FFB800</color>
+    <color name="cp_green">#00E676</color>
+    <color name="cp_green_dim">#0B3D24</color>
+    <color name="cp_red">#FF3D57</color>
+    <color name="cp_purple">#9B5CFF</color>
+
+    <color name="cp_text_primary">#EAF6FF</color>
+    <color name="cp_text_secondary">#94B0CE</color>
+    <color name="cp_text_muted">#5F7A99</color>
+</resources>
